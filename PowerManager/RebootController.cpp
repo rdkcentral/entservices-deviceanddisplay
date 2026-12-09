@@ -84,7 +84,7 @@ void RebootController::heartbeatMsg()
 
     if (_forcedRebootThreshold.IsThresholdExceeded(uptime)) {
          LOGINFO("Going to forced reboot after %lld", uptime);
-         v_secure_system("sh /rebootNow.sh -s PwrMgr -r 'MAINTENANCE_REBOOT' -o 'Forced Maintenance reboot'");
+         v_secure_system("sh /rebootNow.sh -s PwrMgr -r 'Forced Maintenance reboot' -o 'Forced Maintenance reboot'");
     }
 
     scheduleHeartbeat();
